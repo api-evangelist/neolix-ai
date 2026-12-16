@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Neolix AI provides an intelligence-first autonomous delivery platform that leverages AI-driven robotics to handle logistics from last‑mile to line‑haul, offering scalable solutions for urban and intercity freight transport, optimizing routes, safety, and operational efficiency across diverse supply chains.
+Neolix AI provides an intelligence‑first autonomous delivery platform that leverages AI‑driven robotics to handle logistics from last‑mile to line‑haul. The company offers scalable solutions for urban and intercity freight transport, optimizing routes, safety, and operational efficiency across diverse supply chains. Their technology includes mapless autonomous driving, spatial intelligence, intelligent manufacturing, and a unified platform that supports flexible deployment and expansion for a variety of logistics use cases.
 
 **Areas:** Company · Autonomous Delivery · AI Robotics · Logistics · Transportation
 
@@ -96,7 +96,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 8.2** — minimal · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 8.2** — minimal · rubric 0.37.0 · scored 2026-12-16
 
 | Facet | Score |
 |---|---|
@@ -137,6 +137,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
 **Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
